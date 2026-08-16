@@ -1,0 +1,16 @@
+tool=AVA-A0-M2-CLAIM-GRAPH-RUST-V0.1.0
+standard=RUST-FIRST-DEVELOPMENT-V1
+owner=Desk #534 — Ariadne 001 — Verified Research-to-Silicon Pipeline
+paper=IACR-ePrint-2026-1469
+repository=qoosmo/mlp
+commit=3f391f86da7cfef10890b8d7922d234f693d9a0a
+target=eval_circuit(coeffs,r)=eval_naive(coeffs,r)
+graph_sha256=0a96562145ab30219973c131cc327475d8021986adddd34c1acc53b8199b5276
+nodes_sha256=45896769dab356796a2196094aeeb00bfb0462dbb3ee17ea2d4d09e8219e3d43
+edges_sha256=7eac431ed443569566b6b085ab49b027650b0f25096ab20664fc126ccaa31739
+node_count=15
+edge_count=20
+rust_check=PASS
+rust_test=PASS
+historical_clippy=-D warnings NONBLOCKING_COMPATIBILITY_DEBT
+formal_status=UNVERIFIED
